@@ -1,10 +1,10 @@
 After installing **NB Figlet** create or open a text file, type a header on a line then press `Ctrl + Alt + F`, you should get something like the following:
 
-![](screenshot.png)
+![](images/screenshot.png)
 
 Alternatively select some text, right click on it to bring up the context menu and choose _Figletize_ (should be after _Paste_ item) as in the following image:
 
-![context-menu.png]
+![](images/context-menu.png)
 
 
 ## Tips
