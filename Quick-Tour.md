@@ -2,7 +2,7 @@ After installing **NB Figlet** create or open a text file, type a header on a li
 
 ![Results](images/screenshot.png)
 
-Alternatively select some text, right click on it to bring up the context menu and choose _Figletize_ (should be after _Paste_ item) as in the following image:
+Alternatively select some text and choose _Figletize_ from the _Edit_ menu or the context menu of the current editor (should be after _Paste_ item) as in the following image:
 
 ![Context menu action](images/context-menu.png)
 
